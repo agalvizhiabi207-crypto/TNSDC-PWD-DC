@@ -1,0 +1,124 @@
+Sure! Here’s a simple, single-file portfolio using HTML, CSS, and JavaScript together. You can copy this into a single .html file and open it in a browser.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #007BFF;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 10px 0;
+    }
+    nav a {
+      color: #007BFF;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .project {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      padding: 15px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .project:hover {
+      transform: scale(1.05);
+    }
+    button {
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Agalvizhi</h1>
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a passionate web developer who loves building creative projects. Welcome to my portfolio!</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Project 1</h3>
+        <p>A cool web app I built using HTML, CSS, and JS.</p>
+        <button onclick="alert('You clicked Project 1!')">Learn More</button>
+      </div>
+      <div class="project">
+        <h3>Project 2</h3>
+        <p>An interactive website with dynamic content.</p>
+        <button onclick="alert('You clicked Project 2!')">Learn More</button>
+      </div>
+      <div class="project">
+        <h3>Project 3</h3>
+        <p>A fun JavaScript game project.</p>
+        <button onclick="alert('You clicked Project 3!')">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>If you want to get in touch, click the button below:</p>
+    <button onclick="showEmail()">Show Email</button>
+  </section>
+
+  <script>
+    function showEmail() {
+      alert('You can contact me at: myemail@example.com');
+    }
+  </script>
+</body>
+</html>
+
+
+
+
